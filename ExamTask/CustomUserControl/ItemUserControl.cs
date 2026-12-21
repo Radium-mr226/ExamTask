@@ -134,7 +134,7 @@ namespace ExamTask.CustomUserControl
                 }
                 else
                 {
-                    OrderStorage.Items.Remove(itemOrder);                   
+                OrderStorage.Items.Remove(itemOrder);
                 }
                 
                 

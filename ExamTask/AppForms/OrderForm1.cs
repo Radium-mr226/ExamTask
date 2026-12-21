@@ -100,7 +100,7 @@ namespace ExamTask.AppForms
             if (type == 0)
                 FillFieldsOrder();
             else
-                FillFields();
+            FillFields();
         }
 
         private void button3_Click(object sender, EventArgs e)
@@ -111,7 +111,7 @@ namespace ExamTask.AppForms
                 OrderStorage.Items.Clear();
                 MessageBox.Show("Заказ оформлен.", "Информация", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 if (this.Owner is MainForm mainForm)
-                    mainForm.RefillList();
+                mainForm.RefillList();
                 this.DialogResult = DialogResult.OK;
             }
             catch (Exception ex)

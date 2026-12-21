@@ -31,6 +31,7 @@
             this.Namelabel = new System.Windows.Forms.Label();
             this.CategoryLabel = new System.Windows.Forms.Label();
             this.Quantitylabel = new System.Windows.Forms.Label();
+            this.Fabriclabel = new System.Windows.Forms.Label();
             this.Costlabel = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
             this.Fabriclabel = new System.Windows.Forms.Label();
@@ -67,6 +68,16 @@
             this.Quantitylabel.Size = new System.Drawing.Size(120, 28);
             this.Quantitylabel.TabIndex = 3;
             this.Quantitylabel.Text = "Количество";
+            // 
+            // Fabriclabel
+            // 
+            this.Fabriclabel.AutoSize = true;
+            this.Fabriclabel.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.Fabriclabel.Location = new System.Drawing.Point(307, 154);
+            this.Fabriclabel.Name = "Fabriclabel";
+            this.Fabriclabel.Size = new System.Drawing.Size(145, 28);
+            this.Fabriclabel.TabIndex = 4;
+            this.Fabriclabel.Text = "Производство";
             // 
             // Costlabel
             // 
@@ -134,9 +145,12 @@
         }
 
         #endregion
+
+        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label Namelabel;
         private System.Windows.Forms.Label CategoryLabel;
         private System.Windows.Forms.Label Quantitylabel;
+        private System.Windows.Forms.Label Fabriclabel;
         private System.Windows.Forms.Label Costlabel;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Label Fabriclabel;

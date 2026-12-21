@@ -31,6 +31,7 @@ namespace ExamTask.AppForms
         public MainForm(Users us)
         {
             InitializeComponent();
+            FillComboBoxes();
             user = us;
             FillComboBoxes();
             if (user.RoleId == 1) role = 1;
